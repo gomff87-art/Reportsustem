@@ -1,0 +1,21 @@
+name: CustomReports
+version: ${project.version}
+main: ru.customreports.CustomReports
+api-version: '26.3'
+description: Custom player reports
+commands:
+  report:
+    description: Пожаловаться на игрока
+    usage: /report <игрок> <причина>
+    aliases: [rep, жалоба]
+  reports:
+    description: Управление жалобами
+    usage: /reports [list|close <id>|tp <id>|reload]
+    aliases: [reps]
+permissions:
+  customreports.use:
+    default: true
+  customreports.admin:
+    default: op
+  customreports.bypass-cooldown:
+    default: op
