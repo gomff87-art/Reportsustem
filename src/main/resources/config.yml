@@ -1,0 +1,30 @@
+settings:
+  cooldown-seconds: 60
+  min-reason-length: 5
+  max-reason-length: 100
+  # Один игрок не может подать жалобу на одного и того же игрока, пока первая открыта
+  block-duplicates: true
+  notify-sound: ENTITY_EXPERIENCE_ORB_PICKUP
+
+# Формат MiniMessage. Плейсхолдеры: <reporter> <target> <reason> <id>
+messages:
+  prefix: "<red><bold>[Репорт]</bold></red> "
+  no-permission: "<red>У вас нет прав."
+  usage-report: "<gray>Использование: <white>/report <игрок> <причина>"
+  player-not-found: "<red>Игрок <white><target></white> не найден."
+  self-report: "<red>Нельзя пожаловаться на себя."
+  reason-short: "<red>Причина слишком короткая (минимум <min> симв.)."
+  reason-long: "<red>Причина слишком длинная (максимум <max> симв.)."
+  cooldown: "<red>Подождите ещё <white><seconds></white> сек. перед новой жалобой."
+  duplicate: "<red>Вы уже отправили жалобу на этого игрока, она ещё рассматривается."
+  sent: "<green>Жалоба №<id> на <white><target></white> отправлена. Спасибо!"
+  admin-notify: "<yellow>№<id> <white><reporter></white> → <white><target></white><gray>: <reason> <click:run_command:'/reports tp <id>'><aqua>[ТП]</aqua></click> <click:run_command:'/reports close <id>'><red>[Закрыть]</red></click>"
+  list-header: "<gold>Открытые жалобы (<count>):"
+  list-entry: "<yellow>№<id> <white><reporter></white> → <white><target></white><gray>: <reason> <click:run_command:'/reports tp <id>'><aqua>[ТП]</aqua></click> <click:run_command:'/reports close <id>'><red>[X]</red></click>"
+  list-empty: "<green>Открытых жалоб нет."
+  closed: "<green>Жалоба №<id> закрыта."
+  closed-notify-reporter: "<green>Ваша жалоба №<id> на <white><target></white> рассмотрена. Спасибо!"
+  not-found: "<red>Жалоба №<id> не найдена."
+  tp-offline: "<red>Игрок <white><target></white> сейчас не в сети."
+  tp-ok: "<green>Телепортация к <white><target></white>."
+  reloaded: "<green>Конфиг перезагружен."
