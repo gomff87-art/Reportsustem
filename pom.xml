@@ -27,7 +27,7 @@
             <groupId>io.papermc.paper</groupId>
             <artifactId>paper-api</artifactId>
             <!-- Подставь точную версию с репозитория Paper, если 26.3 называется иначе -->
-            <version>26.3-R0.1-SNAPSHOT</version>
+            <version>[26.3.build,)</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>
